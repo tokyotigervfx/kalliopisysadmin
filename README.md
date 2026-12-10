@@ -37,9 +37,15 @@ See the [LICENSE](LICENSE) file for details.
 
 ## Downloads
 
-Official installation images (ISO) will be published through the project's GitHub Releases.
+**Kalliopi OS SysAdmin Edition 1.0**
 
-Visit the [Releases](../../releases) section to find available versions.
+The official installation ISO is hosted on SourceForge.
+
+[Download Kalliopi OS SysAdmin Edition 1.0](https://sourceforge.net/projects/kalliopisysadmin/files/Kalliopi-OS-SysAdmin-1.0/)
+
+[Download SHA256 Checksum](https://sourceforge.net/projects/kalliopisysadmin/files/Kalliopi-OS-SysAdmin-1.0/)
+
+For source code, project documentation and development updates, visit the [GitHub Releases](../../releases) section.
 
 ## Documentation & Community
 
